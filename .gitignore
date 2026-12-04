@@ -1,0 +1,13 @@
+# CMake build output
+/build/
+# Compiled Files
+*.o
+*.a
+*.so
+*.out
+#IDE and editor files
+.vscode/
+.idea/
+#OS files
+.DS_Store
+Thumbs.db
