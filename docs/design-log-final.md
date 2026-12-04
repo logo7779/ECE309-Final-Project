@@ -6,7 +6,7 @@
 
 **Tools used:** ChatGPT was used to help interpret compiler errors, explain data-structure behavior, and review implementation logic (my understanding of it; this also includes debugging broken code). 
 
-**Visual Studio Code, WSL/Ubuntu, CMake, and the GNU C++ compiler were used for development and testing.
+Visual Studio Code, WSL/Ubuntu, CMake, and the GNU C++ compiler were used for development and testing.
 
 ## 1. LRU Cache
 
